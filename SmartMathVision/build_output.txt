@@ -1,0 +1,17 @@
+﻿  Determining projects to restore...
+C:\Program Files\dotnet\sdk\9.0.305\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.EolTargetFrameworks.targets(32,5): warning NETSDK1138: The target framework 'net6.0-windows' is out of support and will not receive security updates in the future. Please refer to https://aka.ms/dotnet-core-support for more information about the support policy. [C:\Users\zeyne\Desktop\ML\SmartMathVision\SmartMathVision.App\SmartMathVision.App.csproj]
+  All projects are up-to-date for restore.
+C:\Program Files\dotnet\sdk\9.0.305\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.EolTargetFrameworks.targets(32,5): warning NETSDK1138: The target framework 'net6.0-windows' is out of support and will not receive security updates in the future. Please refer to https://aka.ms/dotnet-core-support for more information about the support policy. [C:\Users\zeyne\Desktop\ML\SmartMathVision\SmartMathVision.App\SmartMathVision.App.csproj]
+C:\Users\zeyne\Desktop\ML\SmartMathVision\SmartMathVision.Core\ImageProcessing\BasicImagePreprocessor.cs(59,33): error CS0234: The type or namespace name 'Clamp' does not exist in the namespace 'SmartMathVision.Core.Math' (are you missing an assembly reference?) [C:\Users\zeyne\Desktop\ML\SmartMathVision\SmartMathVision.Core\SmartMathVision.Core.csproj]
+
+Build FAILED.
+
+C:\Program Files\dotnet\sdk\9.0.305\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.EolTargetFrameworks.targets(32,5): warning NETSDK1138: The target framework 'net6.0-windows' is out of support and will not receive security updates in the future. Please refer to https://aka.ms/dotnet-core-support for more information about the support policy. [C:\Users\zeyne\Desktop\ML\SmartMathVision\SmartMathVision.App\SmartMathVision.App.csproj]
+C:\Program Files\dotnet\sdk\9.0.305\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.EolTargetFrameworks.targets(32,5): warning NETSDK1138: The target framework 'net6.0-windows' is out of support and will not receive security updates in the future. Please refer to https://aka.ms/dotnet-core-support for more information about the support policy. [C:\Users\zeyne\Desktop\ML\SmartMathVision\SmartMathVision.App\SmartMathVision.App.csproj]
+C:\Users\zeyne\Desktop\ML\SmartMathVision\SmartMathVision.Core\ImageProcessing\BasicImagePreprocessor.cs(59,33): error CS0234: The type or namespace name 'Clamp' does not exist in the namespace 'SmartMathVision.Core.Math' (are you missing an assembly reference?) [C:\Users\zeyne\Desktop\ML\SmartMathVision\SmartMathVision.Core\SmartMathVision.Core.csproj]
+    2 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:01.05
+
+Workload updates are available. Run `dotnet workload list` for more information.
